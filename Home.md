@@ -1,4 +1,3 @@
-Welcome to the sts wiki!
 
 <h1>Support Ticket System</h1>
 A Support Ticket System based on Laravel.
